@@ -52,7 +52,7 @@ const portfolioContent = {
       name: "Budget Buddy",
       description: "A web application for tracking and managing personal budgets.",
       stack: ["React", "Node.js", "MongoDB"],
-      url: "https://github.com/SoparkarSharvari"
+      url: "https://github.com/SoparkarSharvari/Budget_Buddy"
     }
   ]
 };
