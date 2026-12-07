@@ -7,20 +7,20 @@ import Certificates from './components/Certificates';
 import Experience from './components/Experience';
 import Utilities from './components/Utilities';
 import Hobbies from './components/Hobbies';
+import PortfolioRefresh from './components/PortfolioRefresh';
 
 function App() {
   return (
     <div className="App">
       <Router>
         <Routes>
-          <Route path="/" element={<LandingPage/>}/>
-          <Route path="/myprojects" element={<MyProjects/>}/>
-          <Route path="/About_Sharvari_Soparkar" element={<AboutMePage/>}/>
-          <Route path="/certificates" element={<Certificates/>}/>
-          <Route path="/experience" element={<Experience/>}/>
-          <Route path="/utilities" element={<Utilities/>}/>
-          <Route path="/hobbies" element={<Hobbies/>}/>
-
+          <Route path="/" element={<PortfolioRefresh />} />
+          <Route path="/myprojects" element={<MyProjects />} />
+          <Route path="/About_Sharvari_Soparkar" element={<AboutMePage />} />
+          <Route path="/certificates" element={<Certificates />} />
+          <Route path="/experience" element={<Experience />} />
+          <Route path="/utilities" element={<Utilities />} />
+          <Route path="/hobbies" element={<Hobbies />} />
         </Routes>
       </Router>
     </div>
